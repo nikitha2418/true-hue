@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colour Guesser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1 class="app__title">Colour Guesser</h1>
+      <p class="app__tagline">Find the swatch that matches the value.</p>
+    </header>
+
+    <section class="stats" aria-label="Game stats">
+      <div class="stat">
+        <span class="stat__label">Score</span>
+        <span class="stat__value" id="score">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Level</span>
+        <span class="stat__value" id="level">1</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Streak</span>
+        <span class="stat__value" id="streak">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Best</span>
+        <span class="stat__value" id="best">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat__label">Lives</span>
+        <span class="stat__value" id="lives" aria-label="Lives remaining">♥♥♥</span>
+      </div>
+    </section>
+
+    <section class="target" aria-label="Target colour">
+      <span class="target__hint">Target</span>
+      <output class="target__value" id="target">rgb(0, 0, 0)</output>
+    </section>
+
+    <div class="grid" id="grid" role="group" aria-label="Colour options"></div>
+
+    <p class="message" id="message" role="status" aria-live="polite">Pick the matching colour.</p>
+
+    <div class="overlay" id="overlay" hidden>
+      <div class="overlay__card" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+        <h2 class="overlay__title" id="overlay-title">Out of lives</h2>
+        <p class="overlay__body">
+          You scored <strong id="final-score">0</strong> and reached level <strong id="final-level">1</strong>.
+        </p>
+        <button class="btn" id="restart" type="button">Play again</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
