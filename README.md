@@ -1,4 +1,4 @@
-# Colour Guesser
+# Colour Guesser💫
 
 A browser game that trains your eye for RGB. The game names a colour in text — `rgb(142, 63, 201)` — and shows a grid of swatches. Exactly one is that colour. The rest are deliberate near misses. Pick the right one before you run out of lives.
 
