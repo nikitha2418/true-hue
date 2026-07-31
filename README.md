@@ -26,7 +26,7 @@ No build step, no dependencies, no network. Three files and a browser.
 └─────────────────────────────────────────┘
 ```
 
-## Play
+## Play▶️
 
 Open [index.html](index.html) in any modern browser. That's it.
 
