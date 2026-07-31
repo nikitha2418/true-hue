@@ -41,7 +41,7 @@ open index.html
 npx serve .
 ```
 
-Opening straight from `file://` works fine. Some browsers restrict `localStorage` on `file://` origins; if yours does, the best score simply won't persist between sessions — the game handles it and carries on.
+Opening straight from `file://` works fine. Some browsers restrict `localStorage` on `file://` origins; if yours does, the best score simply won't persist between sessions — the game handles it and carries on.🟣
 
 ## Rules
 
