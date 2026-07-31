@@ -43,7 +43,7 @@ npx serve .
 
 Opening straight from `file://` works fine. Some browsers restrict `localStorage` on `file://` origins; if yours does, the best score simply won't persist between sessions — the game handles it and carries on.🟣
 
-## Rules
+## Rules🪅
 
 - Read the target `rgb()` value, click the swatch that matches it **exactly**.
 - Correct: you score, your streak grows, and the next round loads after a brief flash.
